@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArenaCash — Tela de Retenção (Protótipo)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+
+    <!-- ============================================================
+         Cabeçalho da página de protótipo
+         ============================================================ -->
+    <header class="page-header">
+      <div class="page-eyebrow">Protótipo · v0.2</div>
+      <h1 class="page-title">Tela de Retenção no Cancelamento</h1>
+      <p class="page-subtitle">
+        Iniciativa do Q2 para reduzir cancelamentos efetivos em ≥15%.
+        Três telas-chave do fluxo, do gatilho à confirmação de pausa.
+      </p>
+    </header>
+
+    <!-- Toggle: modo app (1 tela por vez) vs modo demo (todas) -->
+    <div class="demo-toggle">
+      <label>
+        <input type="checkbox" id="demo-mode-toggle" />
+        <span>Ver todas as telas (modo demo)</span>
+      </label>
+    </div>
+
+    <section class="screens-grid">
+
+      <!-- ============================================================
+           TELA 1 — Perfil & Plano (gatilho do fluxo)
+           ============================================================ -->
+      <article class="screen-wrapper" data-screen="profile">
+        <header class="screen-label">
+          <span class="screen-label-tag">Tela 01 · Gatilho</span>
+          <h2 class="screen-label-title">Perfil</h2>
+          <p class="screen-label-desc">
+            Ponto de entrada. Usuária Pro toca em "Cancelar conta" no rodapé do perfil.
+          </p>
+        </header>
+
+        <div class="phone-frame">
+          <div class="phone-statusbar">
+            <span>9:41</span>
+            <span class="phone-statusbar-icons">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 20V4"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><rect x="3" y="8" width="13" height="8" fill="currentColor" stroke="none"/></svg>
+            </span>
+          </div>
+
+          <div class="phone-screen has-tabbar">
+            <div class="app-header">
+              <h1 class="app-header-title">Perfil</h1>
+              <button class="icon-btn" aria-label="Configurações">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              </button>
+            </div>
+
+            <div class="phone-content">
+              <div class="profile-card">
+                <div class="profile-avatar">MS</div>
+                <div>
+                  <div class="profile-info-name">Marina Santos</div>
+                  <div class="profile-info-email">marina.santos@email.com</div>
+                  <span class="plan-badge">
+                    <span class="dot"></span>
+                    PLANO PRO
+                  </span>
+                </div>
+              </div>
+
+              <div class="section-label">C O N T A</div>
+              <nav class="menu-list" aria-label="Configurações da conta">
+                <a class="menu-item" href="#">
+                  <span class="menu-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  </span>
+                  <span class="menu-item-text">Dados pessoais</span>
+                  <span class="menu-item-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </a>
+                <a class="menu-item" href="#">
+                  <span class="menu-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                  </span>
+                  <span class="menu-item-text">Plano</span>
+                  <span class="menu-item-meta">Pro · R$ 19,90/mês</span>
+                  <span class="menu-item-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </a>
+                <a class="menu-item" href="#">
+                  <span class="menu-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </span>
+                  <span class="menu-item-text">Segurança</span>
+                  <span class="menu-item-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </a>
+                <a class="menu-item" href="#">
+                  <span class="menu-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                  </span>
+                  <span class="menu-item-text">Notificações</span>
+                  <span class="menu-item-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </a>
+              </nav>
+
+              <div class="section-label">A J U D A</div>
+              <nav class="menu-list" aria-label="Ajuda e suporte">
+                <a class="menu-item" href="#">
+                  <span class="menu-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  </span>
+                  <span class="menu-item-text">Central de ajuda</span>
+                  <span class="menu-item-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </a>
+                <a class="menu-item" href="#">
+                  <span class="menu-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </span>
+                  <span class="menu-item-text">Falar com a gente</span>
+                  <span class="menu-item-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </a>
+              </nav>
+
+              <!-- CTA destrutivo: dispara Tela 2 -->
+              <a class="danger-link" href="#" data-nav-to="retention">Cancelar conta</a>
+            </div>
+
+            <div class="pa-logo">Product Arena</div>
+
+            <nav class="bottom-tab" aria-label="Navegação principal">
+              <a class="tab-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</a>
+              <a class="tab-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>Investir</a>
+              <a class="tab-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Carteira</a>
+              <a class="tab-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M14.31 8l5.74 9.94"/><path d="M9.69 8h11.48"/><path d="M7.38 12l5.74-9.94"/><path d="M9.69 16L3.95 6.06"/><path d="M14.31 16H2.83"/><path d="M16.62 12l-5.74 9.94"/></svg>Cripto</a>
+              <a class="tab-item active" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Perfil</a>
+            </nav>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============================================================
+           TELA 2 — Tela de Retenção (coração da feature)
+           ============================================================ -->
+      <article class="screen-wrapper" data-screen="retention">
+        <header class="screen-label">
+          <span class="screen-label-tag">Tela 02 · Retenção</span>
+          <h2 class="screen-label-title">Antes de você sair</h2>
+          <p class="screen-label-desc">
+            Tela intermediária com 3 alternativas + resumo do que se perde. A feature em si.
+          </p>
+        </header>
+
+        <div class="phone-frame">
+          <div class="phone-statusbar">
+            <span>9:41</span>
+            <span class="phone-statusbar-icons">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 20V4"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><rect x="3" y="8" width="13" height="8" fill="currentColor" stroke="none"/></svg>
+            </span>
+          </div>
+
+          <div class="phone-screen">
+            <div class="app-header">
+              <button class="app-header-back" aria-label="Voltar" data-nav-back>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                Voltar
+              </button>
+              <button class="icon-btn" aria-label="Fechar" data-nav-to="profile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </button>
+            </div>
+
+            <div class="phone-content">
+              <h2 class="retention-title">Antes de você sair, dá uma olhada nisso.</h2>
+              <p class="retention-subtitle">
+                Tem alternativas que talvez resolvam sem precisar fechar a conta.
+              </p>
+
+              <div class="loss-summary">
+                <div class="loss-summary-label">O QUE VOCÊ PERDE AO CANCELAR</div>
+                <div class="loss-summary-rows">
+                  <div class="loss-row">
+                    <span class="loss-row-label">Saldo investido</span>
+                    <span class="loss-row-value">R$ 8.420,50</span>
+                  </div>
+                  <div class="loss-row">
+                    <span class="loss-row-label">Rendimento (30d)</span>
+                    <span class="loss-row-value positive">+R$ 47,80</span>
+                  </div>
+                  <div class="loss-row">
+                    <span class="loss-row-label">Benefícios Pro</span>
+                    <span class="loss-row-value">3 ativos</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="exit-options" role="list">
+                <button class="exit-card" type="button" data-nav-to="paused">
+                  <span class="exit-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                  </span>
+                  <div class="exit-card-body">
+                    <div class="exit-card-title">
+                      Pausar 30 dias
+                      <span class="exit-card-pill">Recomendado</span>
+                    </div>
+                    <p class="exit-card-desc">
+                      Login bloqueado, saldo preservado. Reativa sozinha em 15/06.
+                    </p>
+                  </div>
+                  <span class="exit-card-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </button>
+
+                <button class="exit-card" type="button" data-modal-open="downgrade">
+                  <span class="exit-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 12 16 16 12"/><line x1="12" y1="8" x2="12" y2="16"/></svg>
+                  </span>
+                  <div class="exit-card-body">
+                    <div class="exit-card-title">Mudar para Free</div>
+                    <p class="exit-card-desc">
+                      Para de pagar R$ 19,90/mês. Mantém a conta e o saldo, sem benefícios Pro.
+                    </p>
+                  </div>
+                  <span class="exit-card-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </button>
+
+                <button class="exit-card" type="button" data-modal-open="contact">
+                  <span class="exit-card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </span>
+                  <div class="exit-card-body">
+                    <div class="exit-card-title">Falar com atendimento</div>
+                    <p class="exit-card-desc">
+                      Chat com humano. Resposta em menos de 2h. Cancelamento fica em espera.
+                    </p>
+                  </div>
+                  <span class="exit-card-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+                </button>
+              </div>
+
+              <button class="tertiary-button" type="button" data-modal-open="cancel">
+                Quero cancelar mesmo assim
+              </button>
+            </div>
+
+            <div class="pa-logo">Product Arena</div>
+
+            <!-- Modal: Mudar para Free -->
+            <div class="modal" id="modal-downgrade" hidden aria-hidden="true">
+              <div class="modal-backdrop" data-modal-close></div>
+              <div class="modal-sheet" role="dialog" aria-labelledby="downgrade-title">
+                <div class="modal-handle"></div>
+                <h3 class="modal-title" id="downgrade-title">Mudar para Free?</h3>
+                <p class="modal-desc">
+                  Você para de pagar R$ 19,90/mês imediatamente. A conta e o saldo continuam intactos.
+                </p>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="downgrade-confirm" />
+                  <span>Entendi que perco os benefícios Pro (rentabilidade extra em CDB, suporte prioritário, TED sem taxa).</span>
+                </label>
+                <div class="btn-stack">
+                  <button class="btn-primary" id="downgrade-submit" type="button" disabled>Confirmar downgrade</button>
+                  <button class="btn-secondary" type="button" data-modal-close>Voltar</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Modal: Falar com atendimento -->
+            <div class="modal" id="modal-contact" hidden aria-hidden="true">
+              <div class="modal-backdrop" data-modal-close></div>
+              <div class="modal-sheet" role="dialog" aria-labelledby="contact-title">
+                <div class="modal-handle"></div>
+                <h3 class="modal-title" id="contact-title">Falar com atendimento</h3>
+                <p class="modal-desc">
+                  Resposta em menos de 2h. Enquanto isso, o cancelamento fica em espera.
+                </p>
+                <form id="contact-form" class="form-stack" novalidate>
+                  <div class="field">
+                    <label for="contact-reason">Motivo</label>
+                    <select id="contact-reason" required>
+                      <option value="">Selecione...</option>
+                      <option value="billing">Cobrança</option>
+                      <option value="bug">Bug ou erro no app</option>
+                      <option value="benefits">Não uso os benefícios Pro</option>
+                      <option value="other">Outro</option>
+                    </select>
+                    <span class="field-error" data-error-for="contact-reason"></span>
+                  </div>
+                  <div class="field">
+                    <label for="contact-message">Como podemos ajudar?</label>
+                    <textarea id="contact-message" rows="4" minlength="10" required placeholder="Conta o que tá rolando..."></textarea>
+                    <span class="field-error" data-error-for="contact-message"></span>
+                  </div>
+                  <div class="btn-stack">
+                    <button type="submit" class="btn-primary">Abrir chat</button>
+                    <button type="button" class="btn-secondary" data-modal-close>Voltar</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Modal: Cancelar mesmo assim -->
+            <div class="modal" id="modal-cancel" hidden aria-hidden="true">
+              <div class="modal-backdrop" data-modal-close></div>
+              <div class="modal-sheet" role="dialog" aria-labelledby="cancel-title">
+                <div class="modal-handle"></div>
+                <h3 class="modal-title" id="cancel-title">Cancelar a conta?</h3>
+                <p class="modal-desc">
+                  Essa ação é definitiva. Pra confirmar, digite <strong>CANCELAR</strong> abaixo.
+                </p>
+                <form id="cancel-form" class="form-stack" novalidate>
+                  <div class="field">
+                    <input type="text" id="cancel-confirm-input" placeholder="CANCELAR" autocomplete="off" autocapitalize="characters" />
+                  </div>
+                  <div class="btn-stack">
+                    <button type="submit" class="btn-primary" id="cancel-submit" disabled>Cancelar conta</button>
+                    <button type="button" class="btn-secondary" data-modal-close>Voltar</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============================================================
+           TELA 3 — Confirmação de pausa (caminho de sucesso)
+           ============================================================ -->
+      <article class="screen-wrapper" data-screen="paused">
+        <header class="screen-label">
+          <span class="screen-label-tag">Tela 03 · Confirmação</span>
+          <h2 class="screen-label-title">Conta pausada</h2>
+          <p class="screen-label-desc">
+            Após escolher "Pausar 30 dias". A hipótese central da iniciativa (US-02).
+          </p>
+        </header>
+
+        <div class="phone-frame">
+          <div class="phone-statusbar">
+            <span>9:41</span>
+            <span class="phone-statusbar-icons">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 20V4"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="18" height="12" rx="2" ry="2"/><line x1="23" y1="13" x2="23" y2="11"/><rect x="3" y="8" width="13" height="8" fill="currentColor" stroke="none"/></svg>
+            </span>
+          </div>
+
+          <div class="phone-screen">
+            <!-- Header minimalista só com botão de fechar (vai pra home) -->
+            <div class="app-header">
+              <span></span>
+              <button class="icon-btn" aria-label="Fechar" data-nav-to="profile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </button>
+            </div>
+
+            <div class="success-screen">
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+
+              <h2 class="success-title">Sua conta está pausada.</h2>
+
+              <div class="success-date">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Reativação automática em <strong>15/06/2026</strong>
+              </div>
+
+              <ul class="success-bullets">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Login bloqueado durante a pausa.
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  Seus <strong>R$ 8.420,50</strong> seguem investidos e rendendo.
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Vamos te avisar por email 3 dias antes da reativação.
+                </li>
+              </ul>
+
+              <div class="btn-stack">
+                <a class="btn-primary" href="#" data-nav-to="profile">Entendi</a>
+                <a class="btn-secondary" href="#" data-modal-open="reactivate">Reativar antes do prazo</a>
+              </div>
+            </div>
+
+            <div class="pa-logo">Product Arena</div>
+
+            <!-- Modal: Reativar antes do prazo -->
+            <div class="modal" id="modal-reactivate" hidden aria-hidden="true">
+              <div class="modal-backdrop" data-modal-close></div>
+              <div class="modal-sheet" role="dialog" aria-labelledby="reactivate-title">
+                <div class="modal-handle"></div>
+                <h3 class="modal-title" id="reactivate-title">Reativar agora?</h3>
+                <p class="modal-desc">
+                  Sua conta volta a ficar ativa imediatamente. Você perde o restante do período de pausa.
+                </p>
+                <div class="btn-stack">
+                  <button class="btn-primary" id="reactivate-submit" type="button">Reativar agora</button>
+                  <button class="btn-secondary" type="button" data-modal-close>Voltar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <footer class="page-footer">
+      <div class="page-footer-brand">Product Arena</div>
+      Protótipo interativo · v0.2 · navegação entre telas + modais + validação de formulário.
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
